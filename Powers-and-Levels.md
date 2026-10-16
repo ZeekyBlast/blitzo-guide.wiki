@@ -96,6 +96,16 @@ These come from who you are, and can't be given to a level.
 | Dev tools | The bot admin |
 | Handle data requests | The bot admin |
 
+## Shift powers
+
+| Power | Lets you | Default levels |
+|---|---|---|
+| Clock in | `/shift in` and Clock in on the staff panel | Leads, Head Moderator, Developer, In-Game Moderator, Discord Moderator, Tester |
+| See shift totals | `/shift report` | Leads, Head Moderator |
+| Approve shift fixes | Approve or deny a shift fix | Leads, Head Moderator |
+
+See [[Shifts]].
+
 ## Other powers
 
-`/perms check` also lists powers for parts of Blitzo that aren't in use yet, such as Triage bugs, Clock in, Request leave and Approve publishes. No command uses them today.
+`/perms check` also lists powers for parts of Blitzo that aren't in use yet, such as Triage bugs, Request leave and Approve publishes. No command uses them today.

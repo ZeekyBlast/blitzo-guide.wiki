@@ -10,6 +10,7 @@ What it does for the team:
 - Moves work along: Claim, Done, review, Blocked and Release.
 - Lets leads turn a template into a Feature and its tasks, and set the order of each queue.
 - Shares a task with contributors through a Brief, without showing them the rest of the plan.
+- Shows who is on shift right now, on the staff panel.
 - Holds pings during your quiet hours, in your own time zone.
 
 Blitzo's replies to your commands are private: only you see them.
@@ -22,6 +23,7 @@ Blitzo's replies to your commands are private: only you see them.
 | Developer | [[Getting Started]], then [[Finding and Doing Work]] |
 | Lead | [[For Leads]] and [[Tasks]] |
 | The Head or the bot admin | [[Setup]] and [[Powers and Levels]] |
+| Moderator, or anyone who clocks in | [[Shifts]] |
 
 Something refused? See [[Troubleshooting]]. Pings and your data: [[Notifications and Privacy]].
 

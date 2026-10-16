@@ -73,7 +73,7 @@ Finds the command for what you want to do.
 - **Who:** anyone, anywhere, even after leaving the team.
 - **You see:** "What do you want to do?" with a list. Pick one, and Blitzo shows the command (tap it to run it) and a tip.
 
-The list: Find and claim work · See my work · Make or look up a task · Plan a Feature (leads) · Fix a mistake on the board · Set up my profile · Set my time zone · Choose where my pings go · See what I can do · See or delete my data · Set up Blitzo (Head and bot admin) · Share work with contributors.
+The list: Find and claim work · See my work · Make or look up a task · Plan a Feature (leads) · Fix a mistake on the board · Set up my profile · Set my time zone · Choose where my pings go · See what I can do · See or delete my data · Set up Blitzo (Head and bot admin) · Share work with contributors · Clock in and out.
 
 ### /perms check
 

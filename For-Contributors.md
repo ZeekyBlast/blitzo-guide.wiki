@@ -46,15 +46,30 @@ Top to bottom:
 4. **Done when:** the checklist. Whoever reviews your work checks it against these lines.
 5. **How to deliver:** the format for your kind of work, when the team has set one. For VO, until a lead changes it: "WAV, 48 kHz, 24-bit, mono, one file per line. Name each file after its line."
 6. Link buttons, named after the site they open.
-7. Buttons: **Claim** while it's Ready; **Done**, **Blocked** and **Release** once it's yours.
+7. Buttons: **Claim** while it's Ready; **Done**, **Deliver**, **Blocked** and **Release** once it's yours.
+
+Once you've handed something in, the card also shows "📦 Delivered 2 times".
 
 The footer says: "This Brief is everything about the task that's shared with you."
 
 Open it again any time with `/task show task:T-12`. `/mine` lists every task you hold.
 
-## Hand in your work
+## Handing in work: Deliver
 
-Blitzo doesn't take files. Hand in your work the way the Brief says, in its How to deliver part and its links. Then press **Done**, on the Brief card or in `/mine`.
+**Deliver** sends your files to the dev team.
+
+- **Who:** the task's owner, while it's in progress.
+- **Where:** the Brief card, and each task in `/mine`.
+- **Form** "Deliver work":
+  - **Files:** 1 to 10 files, 20 MB in all. A single file can be up to 20 MB.
+  - **Note for the dev team** (optional, up to 500 characters): which takes, what changed, anything they should know.
+- **You see:** "Delivery 1 is with the dev team: 2 files. Press Done when everything is handed in."
+
+Blitzo copies your files into a private place only the dev team can see. You can deliver as many times as you need; each one gets the next number. Follow the Brief's How to deliver part for the format and names.
+
+Too big? Blitzo names the file and its size. Send smaller files, or split them over two deliveries.
+
+Press **Done** when everything is handed in, on the Brief card or in `/mine`.
 
 - If your kind of work has a reviewer, the task waits for review. You get **Approved**, or **Changes needed** with a note on what to fix. Fix it, then press **Done** again.
 - Pressed Done too soon? **Undo** works for 10 minutes.

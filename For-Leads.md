@@ -73,6 +73,15 @@ Picks who reviews each discipline's work, or switches reviews off.
 
 The reviewer needs Review work and See the board. When the reviewer finished the task themselves, the review goes to the Head.
 
+## Deliveries
+
+Anyone who holds a task can press **Deliver** (on the Brief card or in `/mine`) to hand in files with a note. Blitzo copies the files into a post:
+
+- in the task's Feature post on the dev-board;
+- or in #managers, when the task has no Feature.
+
+The post reads "📦 Delivery 2 · T-12 · title", with who sent it, the note, and each file's name and size. The task card and the review request then show "📦 2 deliveries · latest: (link)".
+
 ## Reviews: Approve and Changes needed
 
 The reviewer gets a "Request · Review" card: "@Sam finished T-12 · title. Does it meet its done-when lines?", with the lines listed.

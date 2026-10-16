@@ -37,7 +37,7 @@ Picks or creates the channels Blitzo uses.
 | #bot-log | text | Errors and deploy notes. |
 | dev-board | forum | One post per Feature. |
 
-The list also shows slots needed later: #plan, #dev-updates, #staff-panel, bugs, decisions, ideas and wip.
+The list also shows #staff-panel, where the staff panel lives (see [[Shifts]]); once it's set, `/shift panel` posts the panel there. The slots #plan, #dev-updates, bugs, decisions, ideas and wip are needed later.
 
 ### Who can see them
 

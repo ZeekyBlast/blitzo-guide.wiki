@@ -8,5 +8,6 @@
 - [[For Leads]]
 - [[Powers and Levels]]
 - [[Setup]]
+- [[Shifts]]
 - [[Notifications and Privacy]]
 - [[Troubleshooting]]

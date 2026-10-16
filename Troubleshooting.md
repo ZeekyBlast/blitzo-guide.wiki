@@ -133,6 +133,34 @@ Every refusal from Blitzo starts with "⛔ Can't do that" and ends with **Next:*
 | Someone got one of these roles after your preview, so nothing was saved yet. | Check the list again, then press Save. |
 | This preview has expired. | Pick the roles again with `/setup roles`. |
 
+## Shifts
+
+| Blitzo says | What to do |
+|---|---|
+| You can't clock in: no shift type comes with your level. | Ask the Head which shift types your level should have. |
+| You can't clock in as Dev: your level doesn't come with that shift type. | Pick one of yours from Clock in on the staff panel. |
+| You're already clocked in as Dev, since 14:00. | Press Clock out on the staff panel when you stop. |
+| You aren't clocked in. | Clock in from the staff panel, or with `/shift in`. |
+| You aren't clocked in, so there's no shift to pause. | Clock in first, then use Break. |
+| Start: "2.30" isn't a time. Use 24-hour HH:MM, like 14:30. | Press Fix it again with the real times. The same goes for End. |
+| That shift ends in the future. Put the time it really ended. | Press Fix it again. |
+| You can fix only your own shifts that have ended. | See your shifts with `/shift me`. |
+| You already asked to fix this shift. It waits for a decision. | You hear back when someone decides. |
+| There's no shift type called "…". | Start typing, then pick one from the list. |
+| The staff panel's channel isn't set. | The bot admin sets #staff-panel in `/setup channels`, then runs `/shift panel` again. |
+
+## Deliveries
+
+| Blitzo says | What to do |
+|---|---|
+| T-12 isn't yours to deliver: only its owner can, while it's in progress. | See your work in `/mine`. |
+| T-12 isn't in progress, so it can't take a delivery now. | If it was sent back to you, it's in `/mine` again. |
+| A delivery needs at least one file. | Press Deliver again and add the files. |
+| "take3.wav" is 24.0 MB, and Discord takes up to 20 MB a file. | Send smaller files, or split them over two deliveries. |
+| These files add up to 31.5 MB, and one delivery carries up to 20 MB. | Split them over two deliveries. |
+| Blitzo has nowhere to hand this in. | Ask your lead to take the files, or ask the bot admin to set #managers. |
+| Blitzo couldn't hand this in: Discord didn't accept the files. | Try again in a minute. Nothing was saved. |
+
 ## My pings aren't arriving
 
 1. Run `/profile show`. Under Pings it says where they go.
