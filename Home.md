@@ -1,5 +1,7 @@
 # Blitzo
 
+> ⚠️ **Blitzo works in one server only: the team's server.** If someone adds it to any other server, it leaves straight away, and its commands refuse to run anywhere else. Inviting it elsewhere does nothing.
+
 Blitzo is the team's Discord bot for work. It keeps the list of tasks, offers each person the work that fits them, and pings people when something needs them.
 
 What it does for the team:
