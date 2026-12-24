@@ -95,6 +95,7 @@ These come from who you are, and can't be given to a level.
 | Run setup | The bot admin |
 | Dev tools | The bot admin |
 | Handle data requests | The bot admin |
+| Choose game admins, and lock whitelists | The Head and the bot admin |
 
 ## Shift powers
 
@@ -105,6 +106,10 @@ These come from who you are, and can't be given to a level.
 | Approve shift fixes | Approve or deny a shift fix | Leads, Head Moderator |
 
 See [[Shifts]].
+
+## Game commands
+
+The Roblox commands don't use the powers above. They follow your level, and some people get extra rights as a whitelist owner or a game admin. See [[Game Commands]].
 
 ## Other powers
 

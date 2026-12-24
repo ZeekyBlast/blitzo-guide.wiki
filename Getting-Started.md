@@ -73,17 +73,29 @@ Finds the command for what you want to do.
 - **Who:** anyone, anywhere, even after leaving the team.
 - **You see:** "What do you want to do?" with a list. Pick one, and Blitzo shows the command (tap it to run it) and a tip.
 
-The list: Find and claim work · See my work · Make or look up a task · Plan a Feature (leads) · Fix a mistake on the board · Set up my profile · Set my time zone · Choose where my pings go · See what I can do · See or delete my data · Set up Blitzo (Head and bot admin) · Share work with contributors · Clock in and out.
+The list: Find and claim work · See my work · Make or look up a task · Plan a Feature (leads) · Fix a mistake on the board · Set up my profile · Set my time zone · Choose where my pings go · See what I can do · See or delete my data · Set up Blitzo (Head and bot admin) · Share work with contributors · Clock in and out · Show my answers to everyone.
 
 ### /perms check
 
 Shows your levels and every power you hold. See [[Powers and Levels]].
 
+## Who sees the answers
+
+### /visibility
+
+Blitzo's answers are private at first. This switches yours.
+
+- **Who:** anyone on staff, and game admins.
+- `/visibility everyone`: shows them to everyone in the channel. The team server has one switch, and DMs and other servers share another. It changes the one for the place you run it in.
+- `/visibility me`: makes them private again, everywhere.
+
+Some answers always stay private, like `/privacy` and `/export`. [[Game Commands]] follow the switch in every server, so think about who is in the channel: some cards show ban reasons and linked accounts.
+
 ## Where commands work
 
 | Commands | Where |
 |---|---|
-| `/next`, `/mine`, `/task`, `/profile`, `/perms`, `/help`, `/privacy` | The team server, or a DM with Blitzo |
+| `/next`, `/mine`, `/task`, `/profile`, `/perms`, `/shift`, `/visibility`, `/help`, `/privacy`, and the [[Game Commands]] | The team server, DMs, and other servers if you added Blitzo to your own Discord apps |
 | `/plan`, `/setup`, `/export`, `/dev` | Inside the team server only |
 
 Next: [[Finding and Doing Work]].

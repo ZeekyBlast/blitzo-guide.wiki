@@ -161,6 +161,34 @@ Every refusal from Blitzo starts with "⛔ Can't do that" and ends with **Next:*
 | Blitzo has nowhere to hand this in. | Ask your lead to take the files, or ask the bot admin to set #managers. |
 | Blitzo couldn't hand this in: Discord didn't accept the files. | Try again in a minute. Nothing was saved. |
 
+## Game commands
+
+`BobsName` and `title` stand for whoever and whatever the message names. Blitzo often shows a Roblox id instead of a name.
+
+| Blitzo says | What to do |
+|---|---|
+| `@Bob` is not a member Discord knows. | Pick the member from the list Discord shows after `@`, or type their Roblox username without the `@`. |
+| @Bob is not linked to a Roblox account yet. | Type their Roblox username instead, or add them with both `who` and `roblox` once. |
+| There is no Roblox account called `BobsName`. | Check the spelling, or use their Roblox id. |
+| Roblox's name lookup is not answering. | Use their Roblox id, or try again in a minute. |
+| 123456 is already linked to @Kim. | One account belongs to one member. Ask a Dev or higher to fix it with `/link`. |
+| 123456 has a staff rank in the game, so only a Dev or higher links it to a member. | Ask a Dev to use `/link set`. |
+| Dev and up gives out title. | Ask one of the people it names. |
+| Only @Kim gives out title. | It's locked to them. Ask them. |
+| 123456 is already on title. | Nothing to do. |
+| 123456 is on title, but was not added by you. | Game admins take off only the people they added. Ask someone who gives it out. |
+| 10 of 10 picks used on title. | Remove one of your picks, or ask someone who gives it out. |
+| You can add at most 25 people at once. | Split them over two commands. |
+| 123456 is blacklisted from whitelists. | Only a Head Dev or higher can lift it. |
+| Only a Manager+ can … | Manager+ means Head Dev and up. Ask one of them. |
+| That person has a rank equal to or higher than yours. | Ask someone above them. |
+| Roblox allows two ban changes for one account each minute. | Wait a minute and try again. |
+| Your Discord account is not linked to a Roblox account, so a message cannot be sent in your name. | Ask a Dev or higher to link you with `/link set`. |
+| No servers are reporting. | Nobody is playing, or the servers started before the last game update. |
+| Sent, but the server did not answer. | Press Refresh. If the player is still there, try again. |
+
+**I can't find `/whitelist add-all` or `/whitelist clear`.** They're now `/whitelist add whitelist:all` and `/whitelist remove whitelist:all`. If Discord still shows the old ones, restart the Discord app.
+
 ## My pings aren't arriving
 
 1. Run `/profile show`. Under Pings it says where they go.

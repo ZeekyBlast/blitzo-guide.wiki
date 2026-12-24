@@ -9,5 +9,6 @@
 - [[Powers and Levels]]
 - [[Setup]]
 - [[Shifts]]
+- [[Game Commands]]
 - [[Notifications and Privacy]]
 - [[Troubleshooting]]

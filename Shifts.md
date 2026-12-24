@@ -32,12 +32,13 @@ The Head can use every type. Clocking in also needs the Clock in power.
 
 - **One open shift at a time.** Clocking in as another type switches: the old shift ends and a new one starts.
 - **Breaks don't count** toward your time. Clocking out ends a break too.
+- **"Still here?" after 2 hours.** Blitzo DMs you to ask. Press **Still here** and the 2 hours start over. With no answer in 15 minutes, your shift ends at the time it asked.
 - **Auto clock-out at 6 hours.** A shift still open after 6 hours ends at exactly its 6-hour mark, and you get one DM.
 - Leaving the server, or losing your last staff role, ends your open shift.
 
 ### When Blitzo clocks you out
 
-The DM reads "ℹ️ Shift ended · Dev: Your Dev shift ended by itself …, 6 hours after you clocked in …". It has two buttons:
+At the 6-hour mark, the DM reads "ℹ️ Shift ended · Dev: Your Dev shift ended by itself …, 6 hours after you clocked in …". It has two buttons:
 
 - **That's right:** "Thanks. That shift stays as it is."
 - **Fix it:** a form, "Fix my shift", with the real start and end as 24-hour HH:MM, in your time zone. An end before the start means the next day.
@@ -62,6 +63,6 @@ All replies are private. `/shift` works in the team server or in a DM with Blitz
 | `/shift roles type:Dev role:@On Duty` | Sets the On Duty role a type gives. Leave `role` out to clear it. | The Head or the bot admin |
 | `/shift panel` | Posts the staff panel fresh in its channel. | The bot admin |
 
-`/shift in` replies: "You're clocked in as Dev." and reminds you that Blitzo clocks you out after 6 hours.
+`/shift in` replies: "You're clocked in as Dev." and reminds you that Blitzo asks "Still here?" after 2 hours and clocks you out after 6.
 
 For a role to be given, Blitzo's own role must sit above it.

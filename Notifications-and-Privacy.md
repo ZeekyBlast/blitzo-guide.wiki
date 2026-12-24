@@ -66,4 +66,6 @@ Shows what Blitzo keeps about you, and lets you ask for it to be deleted.
   - **Deleting your data:** the bot admin deletes your profile and settings. In the history, your name becomes "former member" and a number. Work you did for the team stays, because it belongs to the team.
 - **Button:** **Ask to delete my data**. The request goes to the bot admin: "Your request went to the bot admin." Your data is deleted once they approve it.
 
+If the game commands know your Roblox account, that link is kept with the game's own data, not in your profile. Deleting your data doesn't remove it yet, so also ask a Dev or higher to end it with `/link remove`.
+
 Pings are kept for 90 days. The change log is kept for the life of the project.
