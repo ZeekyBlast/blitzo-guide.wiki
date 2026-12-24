@@ -119,7 +119,7 @@ Downloads all of Blitzo's data as JSON and CSV files.
 
 If the data is too big for one Discord message, the reply says so. Ask the bot admin for last night's backup instead.
 
-## /dev preview
+## /dev
 
 Shows every Blitzo card with sample data.
 

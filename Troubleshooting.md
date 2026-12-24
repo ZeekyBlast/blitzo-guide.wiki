@@ -9,7 +9,7 @@ Every refusal from Blitzo starts with "⛔ Can't do that" and ends with **Next:*
 | This only works for members of the team server. | Join the team server, then try again. |
 | This is for staff only. | Blitzo doesn't see a staff role on you. Ask your lead for yours. |
 | Your Co-Owner role is waiting for the Head to confirm it. | A Manager-tier role. Try again once the Head has confirmed. |
-| You don't have permission for this (Assign tasks). | You lack the power in brackets. `/perms check` shows yours. Ask your lead if you think you should have it. |
+| You don't have permission for this (Assign tasks). | You lack the power in brackets. `/perms` shows yours. Ask your lead if you think you should have it. |
 | This only works inside the team server. | `/plan`, `/setup`, `/export` and `/dev` work only there. |
 | That command isn't available right now. | Wait a minute for Discord to refresh its command list, then try again. |
 | This part of Blitzo is switched off for now. | Try again later. The bot admin can switch it back on. |
@@ -76,7 +76,7 @@ Every refusal from Blitzo starts with "⛔ Can't do that" and ends with **Next:*
 | T-12 has no Brief, so @Sam can't see it. | Press Brief on its card, then assign. |
 | You asked for this, so you can't decide it. | Nobody decides their own request, such as a review of their own task. |
 | This was already decided. | Nothing else to do. The card updates. |
-| Deciding this needs the "Review work" power, and you don't have it. | `/perms check` shows your powers. |
+| Deciding this needs the "Review work" power, and you don't have it. | `/perms` shows your powers. |
 | @Kim can't review work: they don't have the Review work power. | Pick someone who has it, or ask the Head to give it to their level. |
 | @Kim can't see the board, so they can't review others' work. | Pick someone with See the board. |
 

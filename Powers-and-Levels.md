@@ -6,13 +6,13 @@ Your **level** comes from a Discord role. The Head maps roles to levels in `/set
 - Your rank is your highest level's rank. You can assign or release tasks only for people below your rank.
 - The Head holds every work power and outranks everyone. Blitzo knows the Head by Discord account, not by role.
 
-## /perms check
+## /perms
 
 Shows levels and every power, with where each one comes from.
 
 - **Who:** anyone on staff.
 - **Option:** `user`. Leave it empty to check yourself.
-- **Example:** `/perms check user:@Sam`
+- **Example:** `/perms user:@Sam`
 - **You see:** "Powers · Sam": their levels and rank, then each power with its source, like "✅ Claim tasks (via Tester)". A Manager-tier role still waiting shows "⏳ Waiting for the Head: Co-Owner".
 
 ## The default levels
@@ -113,4 +113,4 @@ The Roblox commands don't use the powers above. They follow your level, and some
 
 ## Other powers
 
-`/perms check` also lists powers for parts of Blitzo that aren't in use yet, such as Triage bugs, Request leave and Approve publishes. No command uses them today.
+`/perms` also lists powers for parts of Blitzo that aren't in use yet, such as Triage bugs, Request leave and Approve publishes. No command uses them today.

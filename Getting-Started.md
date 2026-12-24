@@ -75,7 +75,7 @@ Finds the command for what you want to do.
 
 The list: Find and claim work · See my work · Make or look up a task · Plan a Feature (leads) · Fix a mistake on the board · Set up my profile · Set my time zone · Choose where my pings go · See what I can do · See or delete my data · Set up Blitzo (Head and bot admin) · Share work with contributors · Clock in and out · Show my answers to everyone.
 
-### /perms check
+### /perms
 
 Shows your levels and every power you hold. See [[Powers and Levels]].
 
@@ -86,8 +86,8 @@ Shows your levels and every power you hold. See [[Powers and Levels]].
 Blitzo's answers are private at first. This switches yours.
 
 - **Who:** anyone on staff, and game admins.
-- `/visibility everyone`: shows them to everyone in the channel. The team server has one switch, and DMs and other servers share another. It changes the one for the place you run it in.
-- `/visibility me`: makes them private again, everywhere.
+- `/visibility`: shows them to everyone in the channel. The team server has one switch, and DMs and other servers share another. It changes the one for the place you run it in.
+- Run it again in the same place to make them private again, everywhere.
 
 Some answers always stay private, like `/privacy` and `/export`. [[Game Commands]] follow the switch in every server, so think about who is in the channel: some cards show ban reasons and linked accounts.
 
